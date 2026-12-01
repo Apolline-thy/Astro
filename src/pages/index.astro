@@ -1,9 +1,23 @@
 ---
-import Layout from '../layouts/Layout.astro';
+import Layout from "../layouts/Layout.astro";
 ---
 
-<Layout title="Accueil - Mon portfolio">
-	<h1>Bonjour, je suis Prénom Nom</h1>
-	<p>Étudiant en BUT MMI. Bienvenue sur mon portfolio.</p>
-	<a href="/projets">Voir mes projets</a>
+<Layout title="Accueil - Mon portfolio" fullWidth>
+  <section class="relative flex h-screen w-full items-center justify-center overflow-hidden">
+    <img
+      src="/assets/chapiteau.svg"
+      alt="Chapiteau"
+      class="absolute inset-0 h-full w-full object-cover"
+    />
+    <div class="relative z-10 flex flex-col items-center gap-5">
+      <div class="text-center">
+        <h2 class="text-2xl">WELCOME TO THE CIRCUS</h2>
+        <h1 class="text-8xl">Portfolio</h1>
+      </div>
+      <div class="flex gap-5">
+        <a class="bg-red rounded p-2" href="/projets">Voir mes projets</a>
+        <a class="bg-red rounded p-2" href="/projets">A propos</a>
+      </div>
+    </div>
+  </section>
 </Layout>

@@ -1,13 +1,45 @@
 @import "tailwindcss";
 
+@import "tailwindcss";
 
-a {
-    color: blue;
+@theme inline {
+  --color-bg: var(--clr-cream);
+  --color-red: var(--clr-red);
+  --color-yellow: var(--clr-yellow);
+  --color-dark: var(--clr-dark);
+  --color-blue: var(--clr-blue);
+  --font--aboreto: var(--font-aboreto);
+  --font--roboto: var(--font-roboto);
+  --font--aclonica: var(--font-aclonica);
 }
-a:hover {
+
+@layer base {
+  :root {
+    /* Tokens primitifs */
+    --clr-cream: #f6f1d5;
+    --clr-dark: #1a1a1a;
+    --clr-red: #c95d5d;
+    --clr-blue: #8fb4e8;
+    --clr-yellow: #ffe57a;
+  }
+
+  body {
+    background-color: var(--color-bg);
+    color: var(--color-fg);
+    font-family: "Roboto", sans-serif;
+  }
+  h1 {
+    font-family: "Aclonica", sans-serif;
+  }
+  h2,
+  h3 {
+    font-family: "Aboreto", sans-serif;
+  }
+  a:hover {
     text-decoration: underline;
-}
+  }
 
-button {
-    @apply p-1 m-1 border-1
+  button {
+    @apply p-1 m-1 border-1;
+  }
 }
