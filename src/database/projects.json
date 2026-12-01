@@ -1,31 +1,23 @@
 [
   {
-    "slug": "carte",
-    "name": "carte",
+    "slug": "porco rosso",
+    "name": "Porco Rosso",
     "description": "Graphisme",
-    "image": "/assets/cards.png",
+    "image": "/assets/google.png",
     "technologies": ["Illustrator"]
   },
   {
     "slug": "ladurée",
-    "name": "ladurée",
+    "name": "Ladurée",
     "description": "Création d'un site Click and Collect pour la maison Ladurée",
-    "image": "assets/laduree.png",
+    "image": "/assets/laduree.png",
     "technologies": ["Figma"]
   },
   {
     "slug": "Course retro running",
     "name": "Course retro running",
     "description": "Courte description du troisième projet.",
-    "image": "assets/canette.png",
+    "image": "/assets/canette.png",
     "technologies": ["Illustrator", "Photoshop"]
-  },
-
-  {
-    "slug": "mon-nouveau-projet",
-    "name": "Mon nouveau projet",
-    "description": "Description du projet.",
-    "image": "https://placehold.co/600x400",
-    "technologies": ["Astro", "Tailwind"]
   }
 ]
